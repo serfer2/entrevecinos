@@ -141,7 +141,7 @@ services:
 
   db:
     # Se actualiza aparte, con copia previa: `up -d` no lo reinicia si no cambia (TK-082).
-    image: postgres:16.15
+    image: postgres:19.0
     restart: unless-stopped
     # El entrypoint de la imagen oficial cambia el propietario de los datos y pasa a `postgres`.
     cap_drop: [ALL]
