@@ -2,7 +2,7 @@ name: entrevecinos
 
 services:
   db:
-    image: postgres:16
+    image: postgres:19
     restart: unless-stopped
     environment:
       POSTGRES_USER: ${POSTGRES_USER:-entrevecinos}
